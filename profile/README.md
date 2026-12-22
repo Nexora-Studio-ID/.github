@@ -12,8 +12,3 @@ Software house based in Indonesia. We design and build web apps, mobile apps, an
 ## How we work
 
 We write code that's easy to maintain, keep clients updated as work progresses, and prefer long-term partnerships over one-off projects.
-
-## Contact
-
-- Website: [nexora.id](https://nexora.id)
-- Email: [hello@nexora.id](mailto:hello@nexora.id)
